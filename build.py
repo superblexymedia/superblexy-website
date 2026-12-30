@@ -48,7 +48,7 @@ def short_item(vid, caption):
 
 LOGOS = [('client-pulse-sports', 'Pulse Sports', 200, 113), ('client-marketing32', 'Marketing32', 160, 161),
          ('client-flinx-realty', 'FlinX Realty', 200, 101), ('client-big-technology-podcast', 'Big Technology Podcast', 160, 155),
-         ('client-battabox', 'BattaBox', 160, 143)]
+         ('client-battabox', 'BattaBox', 160, 143), ('client-indiewalls', 'Indiewalls', 320, 120)]
 
 def trusted():
     def row(hidden):
